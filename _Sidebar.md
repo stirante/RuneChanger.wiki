@@ -10,7 +10,7 @@
     * [[Disenchant all champions]]
     * [[Runebook]]
 * **Developer Guide**
-   * [[How to help us without coding (Translating)]]
+   * [[Translating]]
    * [[Code Conventions]]
    * [[Building with intellij IDEA]]
    * [[Pull requests]]
