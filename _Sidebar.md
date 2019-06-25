@@ -9,6 +9,7 @@
     * [[Craft all keys]]
     * [[Disenchant all champions]]
     * [[Runebook]]
+    * [[Runepage Sharing]]
 * **Developer Guide**
    * [[Translating]]
    * [[Code Conventions]]
