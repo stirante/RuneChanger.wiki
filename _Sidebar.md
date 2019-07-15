@@ -1,6 +1,7 @@
 # Table of Contents
 * **User Guide**
   * [[FAQ]]
+  * [[Program Arguments]]
   * [[How to install]]
   * **Features**
     * [[No-Away]]
