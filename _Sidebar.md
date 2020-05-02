@@ -14,5 +14,5 @@
 * **Developer Guide**
    * [[Translating]]
    * [[Code Conventions]]
-   * [[Building with intellij IDEA]]
+   * [[Setting up development environment]]
    * [[Pull requests]]
