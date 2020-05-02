@@ -7,7 +7,6 @@
     * [[No-Away]]
     * [[AutoQueue]]
     * [[Quick-Replies]]
-    * [[Craft all keys]]
     * [[Disenchant all champions]]
     * [[Runebook]]
     * [[Runepage Sharing]]
