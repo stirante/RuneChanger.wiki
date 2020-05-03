@@ -30,7 +30,7 @@ This is not a required knowledge, but I decided to share, because I'm really pro
 
 * **clean** - this phase additionally cleans `image/` directory
 * **revision** - adds information about a branch and commit to maven properties
-* **revision** - I added resource filtering, to fill `version.json` file and all scripts with useful information
+* **resource** - I added resource filtering, to fill `version.json` file and all scripts with useful information
 * **jlink** - creates JRE image with required modules and saves it to `target/image/`
 * **single** - assembly plugin creates zip file with JRE image, libraries, scripts and main jar
 * **java** - exec plugin runs class `com.stirante.runechanger.util.AutoUpdater`. This class unpacks zip created in a previous step to `image` folder, generates update definition and opens the folder in Explorer.
