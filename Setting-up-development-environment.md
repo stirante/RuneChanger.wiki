@@ -1,6 +1,7 @@
 ### Setting up JDK and tools
 * Install [AdoptOpenJDK 12 (64 bit version)](https://adoptopenjdk.net/releases.html?variant=openjdk12&jvmVariant=hotspot)
-* Download [JavaFX](https://gluonhq.com/download/javafx-12-0-2-sdk-windows/) and extract to JDK installation folder (usually C:\Program Files\AdoptOpenJDK\jdk-12.X.X.12-hotspot\)
+* Download [JavaFX SDK](https://gluonhq.com/download/javafx-12-0-2-sdk-windows/) and extract to JDK installation folder (usually C:\Program Files\AdoptOpenJDK\jdk-12.X.X.12-hotspot\)
+* Download [JavaFX jmods](https://gluonhq.com/download/javafx-12-0-2-jmods-windows/) and extract to jmods folder (usually C:\Program Files\AdoptOpenJDK\jdk-12.X.X.12-hotspot\jmods)
 * Install [Maven](https://maven.apache.org/download.cgi)
 
 ### Getting and building RuneChanger using Git Bash (or any bash shell on Windows)
