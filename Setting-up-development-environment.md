@@ -13,7 +13,7 @@ mvn clean package exec:java
 After this, the folder with whole RuneChanger compiled should open, and the target folder should contain zip with RuneChanger, required libraries and JRE.
 
 ### Running RuneChanger from IntelliJ IDEA
-Press `Alt + Shift + F10` and select Edit Configurations option. 
+Press `Alt + Shift + F10` and select Edit Configurations option. \
 ![](https://files.stirante.com/2020-05-02_19-26-32.png)
 
 Using plus button in top left corner, add Application configuration. Set following properties:
