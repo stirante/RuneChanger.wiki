@@ -1,5 +1,3 @@
-# Keyboard Shortcuts
-
 Keyboard shortcuts are primarily used to trigger debug tools or features, that are not yet ready.
 
 ## System-wided shortcuts
