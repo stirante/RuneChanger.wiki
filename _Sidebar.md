@@ -10,6 +10,7 @@
     * [[Disenchant all champions]]
     * [[Runebook]]
     * [[Runepage Sharing]]
+  * [[Keyboard Shortcuts]]
 * **Developer Guide**
    * [[Translating]]
    * [[Code Conventions]]
